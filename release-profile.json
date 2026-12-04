@@ -1,0 +1,8 @@
+{
+  "service": "agent_memory",
+  "candidate_repository": "Query-farm/vgi-cloudflare-agent-memory",
+  "bin": "vgi-cloudflare-agent-memory-worker",
+  "entry": "src/entries/agent_memory.ts",
+  "version": "0.1.0",
+  "published": false
+}
